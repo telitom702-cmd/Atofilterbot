@@ -83,4 +83,4 @@ referral            – Open the referral admin menu
 myrefer             – Show your referral
 ---
 
-<p align="center"><b>Jai Shree Krishna 🙏😉</b></p>
+<p align="center"><b>Dreamzbotz😉</b></p>
