@@ -78,8 +78,7 @@ add_premium         – Add premium access
 remove_premium      – Remove premium access
 premium_users       – List premium users
 restart             – Restart the bot
-reload              – Connect group to private chat id  -xxx```
-
+reload              – Connect group to private chat with Group ID (-100xxxxxxxxxx)
 ---
 
 <p align="center"><b>Jai Shree Krishna 🙏😉</b></p>
