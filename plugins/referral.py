@@ -79,7 +79,7 @@ async def send_refer_prompt(client, uid):
     me = await client.get_me()
     link = f"https://t.me/{me.username}?start=reff_{uid}"
     text = (
-        "📁 ফাইলটি পেতে আপনাকে আগে একজন বন্ধুকে রেফার করতে হবে।\n\n"
+        "📁 ফাইলটি পেতে আপনাকে আগে একজন বন্ধুকে রেফার করুন এবং আনলিমিটেড আমাদের বট ব্যাবহার করুন।\n\n"
         f"🔗 আপনার রেফার লিংক (ট্যাপ করলে কপি হবে):\n<code>{link}</code>"
     )
     kb = InlineKeyboardMarkup([
